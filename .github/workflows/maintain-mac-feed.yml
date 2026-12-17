@@ -14,7 +14,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   preserve:
-    if: github.repository == 'SaadSD-001/agency-os-desktop' && !github.event.release.prerelease
+    if: github.repository == 'splicendicemedia-Editing/agency-os-desktop' && !github.event.release.prerelease
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
