@@ -5,7 +5,7 @@ require 'date'
 require 'digest'
 require 'base64'
 require 'tmpdir'
-REPO = 'SaadSD-001/agency-os-desktop'
+REPO = 'splicendicemedia-Editing/agency-os-desktop'
 TAG = ENV.fetch('RELEASE_TAG')
 abort 'Unexpected release tag' unless TAG.match?(/\Av\d+\.\d+\.\d+\z/)
 
